@@ -42,15 +42,10 @@ function createRoomCard(room) {
   more.href = `product.html?id=${room.id}`;
   more.textContent = 'Подробнее';
 
-  const book = document.createElement('button');
+  const book = document.createElement('a');
   book.className = 'btn btn-primary w-50';
-  book.type = 'button';
+  book.href = 'order.html';
   book.textContent = 'Записаться';
-  book.addEventListener('click', () => {
-    addToCart(room.id);
-    book.textContent = 'Добавлено';
-    setTimeout(() => { book.textContent = 'Записаться'; }, 1200);
-  });
 
   actions.append(more, book);
 
