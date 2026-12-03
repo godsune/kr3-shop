@@ -22,21 +22,23 @@
             <ul class="navbar-nav ms-auto align-items-lg-center">
                 <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
                 <li class="nav-item"><a class="nav-link" href="catalog.html">Залы и форматы</a></li>
+                <li class="nav-item"><a class="nav-link" href="#news">Новости</a></li>
+                <li class="nav-item"><a class="nav-link" href="#support">Поддержка</a></li>
                 <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
                 <li class="nav-item ms-lg-4 mt-2 mt-lg-0">
                     <a href="tel:+79001234567" class="text-white text-decoration-none fw-bold">
                         <i class="bi bi-telephone-fill"></i> +7 (900) 123-45-67
                     </a>
-                    </li>
+                </li>
                 
                 <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
                     <a href="order.html" class="btn btn-primary btn-sm">Забронировать</a>
                 </li>
-<li class="nav-item ms-lg-3 mt-2 mt-lg-0">
-    <button id="themeToggle" class="btn btn-outline-light btn-sm" aria-label="Переключить тему">
-        <i class="bi bi-moon-fill"></i>
-    </button>
-</li>
+                <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                    <button id="themeToggle" class="btn btn-outline-light btn-sm" aria-label="Переключить тему">
+                        <i class="bi bi-moon-fill"></i>
+                    </button>
+                </li>
             </ul>
         </div>
     </div>
@@ -141,6 +143,108 @@
                 <div class="card-body">
                     <h3 class="h5">Приведи друга</h3>
                     <p class="text-muted mb-0">Приведите друга — оба получите скидку 10% на следующую съёмку.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= НОВОСТИ ================= -->
+<section class="container my-5 py-4" id="news">
+    <div class="text-center mb-5">
+        <p class="section-title">Что у нас нового</p>
+        <h2 class="section-heading">Новости студии</h2>
+    </div>
+    <div class="row g-4">
+        <div class="col-12 col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <span class="text-primary fw-bold small">12 ноября 2026</span>
+                    <h3 class="h5 mt-2 mb-3">Новое оборудование</h3>
+                    <p class="text-muted mb-0">Мы закупили новые объективы и софтбоксы для зала «Лофт». Теперь ваши портреты станут еще более детализированными!</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <span class="text-primary fw-bold small">05 ноября 2026</span>
+                    <h3 class="h5 mt-2 mb-3">Расширение студии</h3>
+                    <p class="text-muted mb-0">Мы открыли четвертый зал с белым циклорамой. Идеально для коммерческих съемок и предметки.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <span class="text-primary fw-bold small">20 октября 2026</span>
+                    <h3 class="h5 mt-2 mb-3">Сотрудничество</h3>
+                    <p class="text-muted mb-0">Теперь у нас можно заказать профессионального визажиста прямо на съемку. Скидка 10% для постоянных клиентов.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= ПОДДЕРЖКА ================= -->
+<section class="container my-5 py-4" id="support">
+    <div class="text-center mb-5">
+        <p class="section-title">Мы всегда на связи</p>
+        <h2 class="section-heading">Поддержка</h2>
+        <p class="text-muted mt-3">Остались вопросы? Мы готовы помочь с выбором зала или организацией съёмки.</p>
+    </div>
+    
+    <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+            <div class="accordion shadow-sm" id="accordionSupport">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Как забронировать зал?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionSupport">
+                        <div class="accordion-body text-muted">
+                            Вы можете забронировать зал по телефону, через форму на сайте или написав нам в мессенджеры. Бронь подтверждается после внесения предоплаты 30%.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Можно ли перенести или отменить съёмку?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionSupport">
+                        <div class="accordion-body text-muted">
+                            Да, вы можете перенести бронь без потери предоплаты, если сообщите нам не позднее чем за 48 часов до начала съёмки.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Есть ли у вас парковка?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionSupport">
+                        <div class="accordion-body text-muted">
+                            На территории есть бесплатная парковка для наших клиентов на 10 машиномест. Въезд со стороны улицы Светлой.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card bg-light border-0 mt-4 text-center">
+                <div class="card-body p-4">
+                    <h4 class="mb-3">Нужна помощь прямо сейчас?</h4>
+                    <p class="text-muted mb-4">Позвоните нам или напишите на почту.</p>
+                    <a href="tel:+79001234567" class="btn btn-outline-dark me-2 mb-2">
+                        <i class="bi bi-telephone-fill"></i> +7 (900) 123-45-67
+                    </a>
+                    <a href="mailto:hello@svet-studio.ru" class="btn btn-primary mb-2">
+                        <i class="bi bi-envelope-fill"></i> Написать на почту
+                    </a>
                 </div>
             </div>
         </div>
